@@ -9433,6 +9433,14 @@ section.index-hero-section .hero-text-block {
 .index-hero-section .hero-headline {
   color: rgb(51, 40, 32) !important;
 }
+
+.index-hero-section .hero-service-line-gap {
+  margin-top: 10px;
+}
+
+.index-hero-section .hero-service-line-gap {
+  margin-top: 10px !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
