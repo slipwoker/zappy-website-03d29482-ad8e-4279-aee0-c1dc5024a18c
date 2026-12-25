@@ -9441,29 +9441,6 @@ section.index-hero-section .hero-text-block {
 .index-hero-section .hero-service-line-gap {
   margin-top: 10px !important;
 }
-
-@media (min-width: 769px) {
-#index-hero-section [data-zappy-align-target] {
-  align-items: flex-start !important;
-}
-
-#index-hero-section .hero-headline {
-  text-align: right !important;
-}
-}
-
-@media (min-width: 769px) {
-#index-hero-section .hero-text-block .hero-headline,
-  #index-hero-section .hero-text-block .hero-service-line,
-  #index-hero-section .hero-text-block .hero-location-line,
-  #index-hero-section .hero-text-block .hero-cta-note {
-  text-align: right !important;
-}
-
-#index-hero-section .hero-text-block .hero-buttons {
-  justify-content: flex-start !important;
-}
-}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
