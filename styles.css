@@ -8706,7 +8706,12 @@ nav.navbar {
 
 @media (max-width: 768px) {
 .index-hero-section .hero-bg-wrapper {
-  background-position: 65% 25% !important;
+  background-position: 50% 25%;
+  height: 52vh;
+  min-height: 360px;
+  max-height: 560px;
+  width: 100%;
+  background-size: cover;
 }
 }
 
@@ -8725,6 +8730,9 @@ nav.navbar {
   padding-top: 130px !important;
   padding-bottom: 40px !important;
   justify-content: flex-end !important;
+  width: 100%;
+  max-width: 100%;
+  padding: 28px 18px 48px 18px;
 }
 
 .index-hero-section .hero-bg-wrapper {
@@ -8779,6 +8787,31 @@ nav.navbar {
 
 .index-hero-section .hero-text-group {
   max-width: 100% !important;
+}
+}
+
+@media (min-width: 769px) {
+.index-hero-section .hero-content-container {
+  align-items: flex-end !important;
+  align-self: flex-end !important;
+}
+
+.index-hero-section .hero-text-group {
+  max-width: 40% !important;
+  width: 40% !important;
+  text-align: right !important;
+}
+
+.index-hero-section .hero-headline {
+  font-size: 3rem !important;
+}
+
+.index-hero-section .hero-subtitle {
+  font-size: 1.05rem !important;
+}
+
+.index-hero-section .hero-bg-wrapper {
+  background-position: 32% center !important;
 }
 }
 /* mobile-submenu-overflow-fix */
